@@ -2,7 +2,7 @@ import React from 'react'
 import { useState } from 'react';
 import { lectures } from '../data/lecture';
 import SearchBar from './SearchBar';
-import LectureCard from './lectureCard';
+import LectureCard from './LectureCard';
 import { recentSearches } from '../data/recentSearches';
 import { FaSearch ,FaTimes} from 'react-icons/fa';
 
