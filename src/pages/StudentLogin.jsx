@@ -2,8 +2,8 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useNotification } from '../context/notificationContext';
-import logo from '../assets/logo.png';
-import {motion} from 'motion/react'
+import logo from '../assets/Logo.png';
+import {motion} from 'motion/react';
 
 // Fake students data
 const students = [
