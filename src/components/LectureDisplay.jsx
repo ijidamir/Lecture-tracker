@@ -1,6 +1,6 @@
 import React from 'react'
 import { FaCalendarAlt } from 'react-icons/fa'
-import { todayLecture } from '../data/todaylecture'
+import { todayLecture } from '../data/todayLecture'
 import NextLecture from './NextLecture'
 import TimeTable from './TimeTable'
 import TodaySchedules from './TodaySchedules'
