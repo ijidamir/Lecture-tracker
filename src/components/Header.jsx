@@ -19,7 +19,7 @@ const Header = () => {
     <div className='flex justify-between w-full items-center bg-white py-1 px-4'>
      <div className='flex items-center gap-6 '>
         <div className='flex items-center gap-2'>
-        <img src={logo} width={60} alt="" /><h1 className='text-3xl md:text-4xl font-bold mb-4'>Lecture<span className='bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent'>Link</span>  </h1>
+        <img src={logo} width={70} alt="" /><h1 className='text-3xl md:text-4xl font-bold mb-4'>Lecture<span className='bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent'>Link</span>  </h1>
         </div>
        </div>
            
