@@ -1,6 +1,6 @@
 import React from 'react';
 import image from '../assets/profile.png';
-import logo from '../assets/logo.png';
+import logo from '../assets/Logo.png';
 import{FaBell} from 'react-icons/fa';
 import { useNotification } from '../context/notificationContext';
 import { useLocation } from 'react-router';
